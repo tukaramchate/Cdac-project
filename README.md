@@ -1,4 +1,4 @@
-# CDAC Project
+# ArogyaFlow
 
 A full-stack application built with a React frontend and Spring Boot backend. The project uses PostgreSQL for data storage and follows a microservices architecture.
 
